@@ -1,0 +1,12 @@
+.textareaWrapper {
+}
+.textareaWrapper label {
+  display: block;
+  margin-bottom: 10px;
+}
+.textareaWrapper textarea {
+  width: 100%;
+  min-height: 200px;
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
+}

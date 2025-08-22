@@ -1,0 +1,22 @@
+.aboutPage {
+  text-align: center;
+}
+
+.aboutPage h2 {
+  margin: 40px 0;
+}
+
+.aboutPage p {
+  text-align: justify;
+}
+
+.aboutPage img {
+  width: 50%;
+  height: auto;
+  margin: 20px 0;
+}
+
+.aboutPage h3 {
+  margin: 40px 0;
+  color: #00d16f;
+}

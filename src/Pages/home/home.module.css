@@ -1,0 +1,48 @@
+.homeWrapper {
+}
+
+.homeWrapper h2 {
+  margin-top: 60px;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.articles {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.articles a {
+  width: 23%;
+  height: 100%;
+}
+
+@media (max-width: 1300px) {
+  .homeWrapper a {
+    width: 30%;
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 900px) {
+  .homeWrapper a {
+    width: 45%;
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 660px) {
+  .articles {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 100%;
+  }
+  .homeWrapper a {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+}

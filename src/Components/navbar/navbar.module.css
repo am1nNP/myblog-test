@@ -1,0 +1,26 @@
+.headerWrapper {
+  box-shadow: 0px 3px 5px #ddd;
+}
+.header {
+  height: 4rem;
+  display: flex;
+
+  align-items: center;
+}
+
+.menu {
+  display: flex;
+
+  padding-right: 20px;
+}
+
+.header ul li {
+  cursor: pointer;
+  margin-left: 20px;
+}
+
+@media (max-width: 550px) {
+  .header {
+    font-size: 0.7rem;
+  }
+}

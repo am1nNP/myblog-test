@@ -1,0 +1,29 @@
+.articleWrapper {
+  text-align: center;
+}
+.articleWrapper h1 {
+  margin-top: 50px;
+  margin-bottom: 10px;
+  font-size: 24px;
+}
+
+.articleWrapper img {
+  width: 70%;
+  margin-bottom: 20px;
+  border-radius: 5px;
+}
+
+.articleInfo {
+  display: flex;
+  margin-bottom: 10px;
+}
+
+.articleInfo span {
+  margin-left: 10px;
+  color: #777;
+}
+
+.articleWrapper p {
+  text-align: justify;
+  color: #777;
+}
